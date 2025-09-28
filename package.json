@@ -1,0 +1,12 @@
+{
+  "name": "typora-wikilink-plugin",
+  "version": "0.1.0",
+  "description": "Obsidian-style [[WikiLink]] for Typora; auto-create missing files.",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourname/typora-wikilink-plugin"
+  }
+}

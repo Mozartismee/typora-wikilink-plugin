@@ -1,0 +1,9 @@
+{
+  "name": "wikilink",
+  "displayName": "WikiLink",
+  "version": "0.1.0",
+  "description": "Obsidian-style [[WikiLink]] for Typora; auto-creates missing files in the same folder.",
+  "main": "index.js",
+  "author": "東樺（Tung Hua Liu）",
+  "license": "MIT"
+}
